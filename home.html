@@ -1,0 +1,832 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MauLaku | Jual Beli HP Bekas</title>
+
+  
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+
+    <script src="https://kit.fontawesome.com/3eaf93bef0.js" crossorigin="anonymous"></script>
+
+    <style>
+        body {
+            font-family: 'Roboto', sans-serif;
+        }
+
+        .phoneloop-bg {
+            background-color: rgba(72, 187, 120, 0.25);
+        }
+
+
+  
+        .hero {
+            padding: 48px 0;
+        }
+
+        .hero-img-wrapper {
+            height: 280px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .hero-img-wrapper img {
+            max-height: 100%;
+            max-width: 100%;
+            object-fit: contain;
+        }
+
+     
+        .brand-text {
+            color: #2773a5;
+            font-weight: 500;
+        }
+
+        .about-section {
+            background-color: rgba(72, 187, 120, 0.25);
+        }
+
+        .about-line {
+            width: 80px;
+            height: 4px;
+            background-color: #2773a5;
+            border-radius: 2px;
+        }
+
+  
+        .category-section {
+            background-color: #f8f9fa;
+        }
+
+        .category-box {
+            height: 100%;
+            background: #fff;
+            border-radius: 18px;
+            padding: 28px 20px;
+            box-shadow: 0 8px 24px rgba(0,0,0,0.08);
+            transition: all .3s ease;
+        }
+
+        .category-box:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 16px 36px rgba(0,0,0,0.15);
+        }
+
+        .category-img-circle {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            background: #f1f3f5;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto;
+        }
+
+        .category-img-circle img {
+            max-width: 70%;
+            max-height: 70%;
+            object-fit: contain;
+        }
+
+        .py-6 {
+            padding: 96px 0;
+        }
+        .nav button {
+            border-radius: 20px;
+            font-weight: 500;
+        }
+
+        .our-product-section {
+            background-color: #f2f2f2;
+            padding: 80px 0;
+        }
+
+        .title-line {
+            width: 55px;
+            height: 4px;
+            background-color: #2773a5;
+            border-radius: 2px;
+            margin-top: 10px;
+        }
+
+       
+        .product-logo-box {
+            background: #fff;
+            border-radius: 18px;
+            height: 90px;  
+            width: 300px;               
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+            transition: all .25s ease;
+        }
+
+     
+        .product-logo-box:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 14px 30px rgba(0,0,0,0.12);
+        }
+
+ 
+        .product-logo-box img {
+            max-width: 150px;
+            max-height: 80px;
+            object-fit: contain;
+        }
+
+
+
+
+    </style>
+</head>
+
+<body>
+
+
+
+<!-- NAVBAR -->
+<div class="phoneloop-bg position-relative" style="height: 9vh;">
+    <nav class="navbar navbar-expand-lg navbar-dark h-100" id="navbar">
+        <div class="container">
+            <a href="#" class="text-decoration-none text-dark fst-italic fw-semibold">
+                <img src="logo_maulaku.webp" width="140" height="35" class="me-1">
+                
+            </a>
+
+            <ul class="nav nav-underline ms-auto">
+                <li class="nav-item"><a class="nav-link text-dark active " href="home.html">Home</a></li>
+                <li class="nav-item dropdown">
+                    <a class="nav-link text-dark dropdown-toggle" href="#" data-bs-toggle="dropdown">
+                        Category 
+                    </a>
+                    <ul class="dropdown-menu dropdown-menu-end">
+                        <li><a class="dropdown-item" href="categoryIphone.html">Apple</a></li>
+                        <li><hr class="dropdown-divider "></li>
+                        <li><a class="dropdown-item" href="categorySamsung.html">Samsung</a></li>
+                        <li><hr class="dropdown-divider"></li>
+                        <li><a class="dropdown-item" href="categoryXiomi.html">Xiomi</a></li>
+                        <li><hr class="dropdown-divider"></li>
+                        <li><a class="dropdown-item" href="categoryOppo.html">Oppo</a></li>
+                        <li><hr class="dropdown-divider"></li>
+                        <li><a class="dropdown-item" href="categoryVivo.html">Vivo</a></li>
+                    </ul>
+                </li>
+                <li class="nav-item"><a class="nav-link text-dark" href="about.html">About</a></li>
+            </ul>
+        </div>
+    </nav>
+</div>
+
+<!-- HERO -->
+<header class="bg-light">
+    <div class="container hero">
+        <div class="row align-items-center">
+            <div class="col-md-6">
+                <h1 class="fw-bold mb-3">
+                    Jual Beli HP Bekas<br>Aman & Terpercaya
+                </h1>
+                <p class="text-muted mb-4">
+                    Temukan smartphone bekas berkualitas atau jual HP lamamu
+                    dengan mudah di <span class="brand-text">MauLaku</span>.
+                </p>
+                <a href="#kategori" class="btn btn-dark">Cari HP</a>
+            </div>
+
+            <div class="col-md-6 text-center">
+                <div class="hero-img-wrapper">
+                    <img src="maulaku.png" alt="Hero">
+                </div>
+            </div>
+        </div>
+    </div>
+</header>
+
+<!-- ABOUT -->
+<section class="about-section py-5">
+    <div class="container">
+        <div class="row justify-content-center">
+            <div class="col-lg-9 text-center">
+
+                <h2 class="fw-bold mb-2">About MauLaku</h2>
+                <div class="about-line mx-auto mb-4"></div>
+
+                <p class="text-muted mb-3">
+                    MauLaku adalah platform jual beli HP bekas yang berfokus pada keamanan,
+                    transparansi, dan kemudahan. Kami membantu pembeli mendapatkan smartphone
+                    berkualitas dan membantu penjual menjual HP lama dengan harga yang adil.
+                </p>
+
+                <p class="text-muted">
+                    Dengan sistem kategori yang jelas, informasi kondisi yang transparan,
+                    serta proses transaksi yang sederhana, MauLaku hadir sebagai solusi
+                    modern untuk kebutuhan jual beli HP bekas di era digital.
+                </p>
+
+            </div>
+        </div>
+    </div>
+</section>
+<!-- OUR PRODUCT -->
+<section class="our-product-section">
+    <div class="container">
+
+        <!-- TITLE -->
+        <div class="text-center mb-5">
+            <h3 class="fw-bold">Our Product</h3>
+            <div class="title-line mx-auto"></div>
+        </div>
+
+      
+        <div class="row justify-content-center g-4 mb-4">
+            <div class="col-md-3 col-6">
+                <div class="product-logo-box">
+                    <img src="Samsung.jpg" alt="Samsung">
+                </div>
+            </div>
+
+            <div class="col-md-3 col-6">
+                <div class="product-logo-box">
+                    <img src="Apple.jpg" alt="Apple">
+                </div>
+            </div>
+
+            <div class="col-md-3 col-6">
+                <div class="product-logo-box">
+                    <img src="Xiomi.jpg" alt="Xiaomi">
+                </div>
+            </div>
+        </div>
+
+
+        <div class="row justify-content-center g-4">
+            <div class="col-md-3 col-6">
+                <div class="product-logo-box">
+                    <img src="Oppo.jpg" alt="Oppo">
+                </div>
+            </div>
+
+            <div class="col-md-3 col-6">
+                <div class="product-logo-box">
+                    <img src="vivo2.jpg" alt="Vivo">
+                </div>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<!-- CATEGORY -->
+<section class="category-section py-6" id="kategori">
+    <div class="container">
+
+     
+        <div class="text-center mb-5">
+            <h3 class="fw-bold">Our Category   </h3>
+
+            <ul class="nav justify-content-center gap-2 mt-3 flex-wrap" role="tablist">
+                <li class="nav-item">
+                    <button class="btn btn-outline-dark active px-4"
+                        data-bs-toggle="tab"
+                        data-bs-target="#tab-all">
+                        Semua
+                    </button>
+                </li>
+                <li class="nav-item">
+                    <button class="btn btn-outline-dark px-4"
+                        data-bs-toggle="tab"
+                        data-bs-target="#tab-iphone">
+                        Apple
+                    </button>
+                </li>
+                <li class="nav-item">
+                    <button class="btn btn-outline-dark px-4"
+                        data-bs-toggle="tab"
+                        data-bs-target="#tab-samsung">
+                        Samsung
+                    </button>
+                </li>
+                <li class="nav-item">
+                    <button class="btn btn-outline-dark px-4"
+                        data-bs-toggle="tab"
+                        data-bs-target="#tab-xiaomi">
+                        Xiaomi
+                    </button>
+                </li>
+                <li class="nav-item">
+                    <button class="btn btn-outline-dark px-4"
+                        data-bs-toggle="tab"
+                        data-bs-target="#tab-oppo">
+                        Oppo
+                    </button>
+                </li>
+                <li class="nav-item">
+                    <button class="btn btn-outline-dark px-4"
+                        data-bs-toggle="tab"
+                        data-bs-target="#tab-vivo">
+                        Vivo
+                    </button>
+                </li>
+            </ul>
+        </div>
+
+       
+        <div class="tab-content">
+
+     
+            <div class="tab-pane fade show active" id="tab-all">
+                <div class="row g-4 justify-content-center mt-4">
+
+                    <!-- iPhone -->
+                    <div class="col-md-3 col-sm-6">
+                        <div class="category-box text-center">
+                            <div class="category-img-circle mb-3">
+                                <img src="iphone11.webp">
+                            </div>
+                            <h6 class="fw-bold">Apple</h6>
+                            <p class="text-muted small">iPhone 11</p>
+                        </div>
+                    </div>
+                    <div class="col-md-3 col-sm-6">
+                        <div class="category-box text-center">
+                            <div class="category-img-circle mb-3">
+                                <img src="iphone12.webp">
+                            </div>
+                            <h6 class="fw-bold">Apple</h6>
+                            <p class="text-muted small">iPhone 12</p>
+                        </div>
+                    </div>
+                    <div class="col-md-3 col-sm-6">
+                        <div class="category-box text-center">
+                            <div class="category-img-circle mb-3">
+                                <img src="iphone13.webp">
+                            </div>
+                            <h6 class="fw-bold">Apple</h6>
+                            <p class="text-muted small">iPhone 13</p>
+                        </div>
+                    </div>
+                    <div class="col-md-3 col-sm-6">
+                        <div class="category-box text-center">
+                            <div class="category-img-circle mb-3">
+                                <img src="iphone14.webp">
+                            </div>
+                            <h6 class="fw-bold">Apple</h6>
+                            <p class="text-muted small">iPhone 14</p>
+                        </div>
+                    </div>
+                    <div class="col-md-3 col-sm-6">
+                        <div class="category-box text-center">
+                            <div class="category-img-circle mb-3">
+                                <img src="iphone15.webp">
+                            </div>
+                            <h6 class="fw-bold">Apple</h6>
+                            <p class="text-muted small">iPhone 15</p>
+                        </div>
+                    </div>
+
+                    <!-- Samsung -->
+                    <div class="col-md-3 col-sm-6">
+                        <div class="category-box text-center">
+                            <div class="category-img-circle mb-3">
+                                <img src="samsungS20.webp">
+                            </div>
+                            <h6 class="fw-bold">Samsung</h6>
+                            <p class="text-muted small">Samsung S20 Ultra</p>
+                        </div>
+                    </div>
+                    <div class="col-md-3 col-sm-6">
+                        <div class="category-box text-center">
+                            <div class="category-img-circle mb-3">
+                                <img src="samsung21ultra.webp">
+                            </div>
+                            <h6 class="fw-bold">Samsung</h6>
+                            <p class="text-muted small">Samsung S21 Ultra</p>
+                        </div>
+                    </div>
+                    <div class="col-md-3 col-sm-6">
+                        <div class="category-box text-center">
+                            <div class="category-img-circle mb-3">
+                                <img src="samsung22ultra.webp">
+                            </div>
+                            <h6 class="fw-bold">Samsung</h6>
+                            <p class="text-muted small">Samsung S22 Ultra</p>
+                        </div>
+                    </div>
+                    <div class="col-md-3 col-sm-6">
+                        <div class="category-box text-center">
+                            <div class="category-img-circle mb-3">
+                                <img src="samsung23ultra.webp">
+                            </div>
+                            <h6 class="fw-bold">Samsung</h6>
+                            <p class="text-muted small">Samsung S23 Ultra</p>
+                        </div>
+                    </div>
+                    <div class="col-md-3 col-sm-6">
+                        <div class="category-box text-center">
+                            <div class="category-img-circle mb-3">
+                                <img src="samsung24ultra.webp">
+                            </div>
+                            <h6 class="fw-bold">Samsung</h6>
+                            <p class="text-muted small">Samsung S24 Ultra</p>
+                        </div>
+                    </div>
+
+
+                    <!-- Xiaomi -->
+                    <div class="col-md-3 col-sm-6">
+                        <div class="category-box text-center">
+                            <div class="category-img-circle mb-3">
+                                <img src="xiomimi11.webp">
+                            </div>
+                            <h6 class="fw-bold">Xiaomi</h6>
+                            <p class="text-muted small">Xiomo Mi 11</p>
+                        </div>
+                    </div>
+                    <div class="col-md-3 col-sm-6">
+                        <div class="category-box text-center">
+                            <div class="category-img-circle mb-3">
+                                <img src="xiomimi12.webp">
+                            </div>
+                            <h6 class="fw-bold">Xiaomi</h6>
+                            <p class="text-muted small">Xiomo Mi 12</p>
+                        </div>
+                    </div>
+                    <div class="col-md-3 col-sm-6">
+                        <div class="category-box text-center">
+                            <div class="category-img-circle mb-3">
+                                <img src="xiomimi13.webp">
+                            </div>
+                            <h6 class="fw-bold">Xiaomi</h6>
+                            <p class="text-muted small">Xiomo Mi 13</p>
+                        </div>
+                    </div>
+                    <div class="col-md-3 col-sm-6">
+                        <div class="category-box text-center">
+                            <div class="category-img-circle mb-3">
+                                <img src="xiomimi14.webp">
+                            </div>
+                            <h6 class="fw-bold">Xiaomi</h6>
+                            <p class="text-muted small">Xiomo Mi 13</p>
+                        </div>
+                    </div>
+
+                    <!-- Oppo -->
+                    <div class="col-md-3 col-sm-6">
+                        <div class="category-box text-center">
+                            <div class="category-img-circle mb-3">
+                                <img src="oppo-reno4f.jpg">
+                            </div>
+                            <h6 class="fw-bold">Oppo</h6>
+                            <p class="text-muted small">Oppo Reno 4F</p>
+                        </div>
+                    </div>
+                    <div class="col-md-3 col-sm-6">
+                        <div class="category-box text-center">
+                            <div class="category-img-circle mb-3">
+                                <img src="oppo-reno11f.webp">
+                            </div>
+                            <h6 class="fw-bold">Oppo</h6>
+                            <p class="text-muted small">Oppo Reno 11F</p>
+                        </div>
+                    </div>
+                    <div class="col-md-3 col-sm-6">
+                        <div class="category-box text-center">
+                            <div class="category-img-circle mb-3">
+                                <img src="oppo-reno12f.webp">
+                            </div>
+                            <h6 class="fw-bold">Oppo</h6>
+                            <p class="text-muted small">Oppo Reno 12F</p>
+                        </div>
+                    </div>
+                    <div class="col-md-3 col-sm-6">
+                        <div class="category-box text-center">
+                            <div class="category-img-circle mb-3">
+                                <img src="oppo-reno7.webp">
+                            </div>
+                            <h6 class="fw-bold">Oppo</h6>
+                            <p class="text-muted small">Oppo Reno 7</p>
+                        </div>
+                    </div>
+                    <div class="col-md-3 col-sm-6">
+                        <div class="category-box text-center">
+                            <div class="category-img-circle mb-3">
+                                <img src="oppo-reno8.webp">
+                            </div>
+                            <h6 class="fw-bold">Oppo</h6>
+                            <p class="text-muted small">Oppo Reno 8</p>
+                        </div>
+                    </div>
+
+                    <!-- Vivo -->
+                    <div class="col-md-3 col-sm-6">
+                        <div class="category-box text-center">
+                            <div class="category-img-circle mb-3">
+                                <img src="vivox80.webp">
+                            </div>
+                            <h6 class="fw-bold">Vivo</h6>
+                            <p class="text-muted small">Vivo X80</p>
+                        </div>
+                    </div>
+
+                    <div class="col-md-3 col-sm-6">
+                        <div class="category-box text-center">
+                            <div class="category-img-circle mb-3">
+                                <img src="vivox100.webp">
+                            </div>
+                            <h6 class="fw-bold">Vivo</h6>
+                            <p class="text-muted small">Vivo X100</p>
+                        </div>
+                    </div>
+
+                    <div class="col-md-3 col-sm-6">
+                        <div class="category-box text-center">
+                            <div class="category-img-circle mb-3">
+                                <img src="vivox200.webp">
+                            </div>
+                            <h6 class="fw-bold">Vivo</h6>
+                            <p class="text-muted small">Vivo X200</p>
+                        </div>
+                    </div>
+                    <div class="col-md-3 col-sm-6">
+                        <div class="category-box text-center">
+                            <div class="category-img-circle mb-3">
+                                <img src="vivox500.webp">
+                            </div>
+                            <h6 class="fw-bold">Vivo</h6>
+                            <p class="text-muted small">Vivo X500</p>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- ================= IPHONE ================= -->
+            <div class="tab-pane fade" id="tab-iphone">
+                <div class="row g-4 justify-content-center mt-4">
+                    <div class="col-md-3 col-sm-6">
+                        <div class="category-box text-center">
+                            <div class="category-img-circle mb-3">
+                                <img src="iphone11.webp">
+                            </div>
+                            <h6 class="fw-bold">Apple</h6>
+                            <p class="text-muted small">iPhone 11</p>
+                        </div>
+                    </div>
+                    <div class="col-md-3 col-sm-6">
+                        <div class="category-box text-center">
+                            <div class="category-img-circle mb-3">
+                                <img src="iphone12.webp">
+                            </div>
+                            <h6 class="fw-bold">Apple</h6>
+                            <p class="text-muted small">iPhone 12</p>
+                        </div>
+                    </div>
+                    <div class="col-md-3 col-sm-6">
+                        <div class="category-box text-center">
+                            <div class="category-img-circle mb-3">
+                                <img src="iphone13.webp">
+                            </div>
+                            <h6 class="fw-bold">Apple</h6>
+                            <p class="text-muted small">iPhone 13</p>
+                        </div>
+                    </div>
+                    <div class="col-md-3 col-sm-6">
+                        <div class="category-box text-center">
+                            <div class="category-img-circle mb-3">
+                                <img src="iphone14.webp">
+                            </div>
+                            <h6 class="fw-bold">Apple</h6>
+                            <p class="text-muted small">iPhone 14</p>
+                        </div>
+                    </div>
+                    <div class="col-md-3 col-sm-6">
+                        <div class="category-box text-center">
+                            <div class="category-img-circle mb-3">
+                                <img src="iphone15.webp">
+                            </div>
+                            <h6 class="fw-bold">Apple</h6>
+                            <p class="text-muted small">iPhone 15</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ================= SAMSUNG ================= -->
+            <div class="tab-pane fade" id="tab-samsung">
+                <div class="row g-4 justify-content-center mt-4">
+                    <div class="col-md-3 col-sm-6">
+                        <div class="category-box text-center">
+                            <div class="category-img-circle mb-3">
+                                <img src="samsungS20.webp">
+                            </div>
+                            <h6 class="fw-bold">Samsung</h6>
+                            <p class="text-muted small">Samsung S20 Ultra</p>
+                        </div>
+                    </div>
+                    <div class="col-md-3 col-sm-6">
+                        <div class="category-box text-center">
+                            <div class="category-img-circle mb-3">
+                                <img src="samsung21ultra.webp">
+                            </div>
+                            <h6 class="fw-bold">Samsung</h6>
+                            <p class="text-muted small">Samsung S21 Ultra</p>
+                        </div>
+                    </div>
+                    <div class="col-md-3 col-sm-6">
+                        <div class="category-box text-center">
+                            <div class="category-img-circle mb-3">
+                                <img src="samsung22ultra.webp">
+                            </div>
+                            <h6 class="fw-bold">Samsung</h6>
+                            <p class="text-muted small">Samsung S22 Ultra</p>
+                        </div>
+                    </div>
+                    <div class="col-md-3 col-sm-6">
+                        <div class="category-box text-center">
+                            <div class="category-img-circle mb-3">
+                                <img src="samsung23ultra.webp">
+                            </div>
+                            <h6 class="fw-bold">Samsung</h6>
+                            <p class="text-muted small">Samsung S23 Ultra</p>
+                        </div>
+                    </div>
+                    <div class="col-md-3 col-sm-6">
+                        <div class="category-box text-center">
+                            <div class="category-img-circle mb-3">
+                                <img src="samsung24ultra.webp">
+                            </div>
+                            <h6 class="fw-bold">Samsung</h6>
+                            <p class="text-muted small">Samsung S24 Ultra</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ================= XIAOMI ================= -->
+            <div class="tab-pane fade" id="tab-xiaomi">
+                <div class="row g-4 justify-content-center mt-4">
+                    <div class="col-md-3 col-sm-6">
+                        <div class="category-box text-center">
+                            <div class="category-img-circle mb-3">
+                                <img src="xiomimi11.webp">
+                            </div>
+                            <h6 class="fw-bold">Xiaomi</h6>
+                            <p class="text-muted small">Xiomo Mi 11</p>
+                        </div>
+                    </div>
+                    <div class="col-md-3 col-sm-6">
+                        <div class="category-box text-center">
+                            <div class="category-img-circle mb-3">
+                                <img src="xiomimi12.webp">
+                            </div>
+                            <h6 class="fw-bold">Xiaomi</h6>
+                            <p class="text-muted small">Xiomo Mi 12</p>
+                        </div>
+                    </div>
+                    <div class="col-md-3 col-sm-6">
+                        <div class="category-box text-center">
+                            <div class="category-img-circle mb-3">
+                                <img src="xiomimi13.webp">
+                            </div>
+                            <h6 class="fw-bold">Xiaomi</h6>
+                            <p class="text-muted small">Xiomo Mi 13</p>
+                        </div>
+                    </div>
+                    <div class="col-md-3 col-sm-6">
+                        <div class="category-box text-center">
+                            <div class="category-img-circle mb-3">
+                                <img src="xiomimi14.webp">
+                            </div>
+                            <h6 class="fw-bold">Xiaomi</h6>
+                            <p class="text-muted small">Xiomo Mi 13</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ================= OPPO ================= -->
+            <div class="tab-pane fade" id="tab-oppo">
+                <div class="row g-4 justify-content-center mt-4">
+                    <div class="col-md-3 col-sm-6">
+                        <div class="category-box text-center">
+                            <div class="category-img-circle mb-3">
+                                <img src="oppo-reno4f.jpg">
+                            </div>
+                            <h6 class="fw-bold">Oppo</h6>
+                            <p class="text-muted small">Oppo Reno 4F</p>
+                        </div>
+                    </div>
+                    <div class="col-md-3 col-sm-6">
+                        <div class="category-box text-center">
+                            <div class="category-img-circle mb-3">
+                                <img src="oppo-reno11f.webp">
+                            </div>
+                            <h6 class="fw-bold">Oppo</h6>
+                            <p class="text-muted small">Oppo Reno 11F</p>
+                        </div>
+                    </div>
+                    <div class="col-md-3 col-sm-6">
+                        <div class="category-box text-center">
+                            <div class="category-img-circle mb-3">
+                                <img src="oppo-reno12f.webp">
+                            </div>
+                            <h6 class="fw-bold">Oppo</h6>
+                            <p class="text-muted small">Oppo Reno 12F</p>
+                        </div>
+                    </div>
+                    <div class="col-md-3 col-sm-6">
+                        <div class="category-box text-center">
+                            <div class="category-img-circle mb-3">
+                                <img src="oppo-reno7.webp">
+                            </div>
+                            <h6 class="fw-bold">Oppo</h6>
+                            <p class="text-muted small">Oppo Reno 7</p>
+                        </div>
+                    </div>
+                    <div class="col-md-3 col-sm-6">
+                        <div class="category-box text-center">
+                            <div class="category-img-circle mb-3">
+                                <img src="oppo-reno8.webp">
+                            </div>
+                            <h6 class="fw-bold">Oppo</h6>
+                            <p class="text-muted small">Oppo Reno 8</p>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- ================= VIVO ================= -->
+            <div class="tab-pane fade" id="tab-vivo">
+                <div class="row g-4 justify-content-center mt-4">
+                    <div class="col-md-3 col-sm-6">
+                        <div class="category-box text-center">
+                            <div class="category-img-circle mb-3">
+                                <img src="vivox80.webp">
+                            </div>
+                            <h6 class="fw-bold">Vivo</h6>
+                            <p class="text-muted small">Vivo X80</p>
+                        </div>
+                    </div>
+
+                    <div class="col-md-3 col-sm-6">
+                        <div class="category-box text-center">
+                            <div class="category-img-circle mb-3">
+                                <img src="vivox100.webp">
+                            </div>
+                            <h6 class="fw-bold">Vivo</h6>
+                            <p class="text-muted small">Vivo X100</p>
+                        </div>
+                    </div>
+
+                    <div class="col-md-3 col-sm-6">
+                        <div class="category-box text-center">
+                            <div class="category-img-circle mb-3">
+                                <img src="vivox200.webp">
+                            </div>
+                            <h6 class="fw-bold">Vivo</h6>
+                            <p class="text-muted small">Vivo X200</p>
+                        </div>
+                    </div>
+                    <div class="col-md-3 col-sm-6">
+                        <div class="category-box text-center">
+                            <div class="category-img-circle mb-3">
+                                <img src="vivox500.webp">
+                            </div>
+                            <h6 class="fw-bold">Vivo</h6>
+                            <p class="text-muted small">Vivo X500</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- ACTION -->
+        <div class="d-flex justify-content-center mt-5">
+            <div class="dropdown">
+                <button class="btn btn-dark dropdown-toggle px-4" data-bs-toggle="dropdown">
+                    Lihat Semua
+                </button>
+                <ul class="dropdown-menu">
+                    <li><a class="dropdown-item" href="categoryIphone.html">Apple</a></li>
+                    <li><a class="dropdown-item" href="categorySamsung.html">Samsung</a></li>
+                    <li><a class="dropdown-item" href="categoryXiomi.html">Xiaomi</a></li>
+                    <li><a class="dropdown-item" href="categoryOppo.html">Oppo</a></li>
+                    <li><a class="dropdown-item" href="categoryVivo.html">Vivo</a></li>
+                </ul>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
